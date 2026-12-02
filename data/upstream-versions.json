@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "notes": "Metadata only; APK identifier differences require a separately acquired and scanned APK. Google Gboard versions from APKMirror are best effort. Corrected initial beta classification baseline will be populated on next run.",
   "patches": {
-    "patchVersion": "4.5.0",
+    "patchVersion": "4.6.0",
     "supportedGboardVersions": [
       "18.5.4.993608717-release-arm64-v8a"
     ]
   },
   "mirror": {
     "stable": "18.6.10.1002251336",
-    "beta": "18.8.1.1022711984"
+    "beta": "18.8.2.1022711984"
   },
   "history": [
     {
@@ -26,6 +26,22 @@
       },
       "changeTypes": [
         "initial source baseline / patch release"
+      ]
+    },
+    {
+      "observedAt": "2026-12-02T06:42:30.712Z",
+      "patches": {
+        "patchVersion": "4.6.0",
+        "supportedGboardVersions": [
+          "18.5.4.993608717-release-arm64-v8a"
+        ]
+      },
+      "mirror": {
+        "stable": "18.6.10.1002251336",
+        "beta": "18.8.2.1022711984"
+      },
+      "changeTypes": [
+        "public Gboard version listing"
       ]
     }
   ]
