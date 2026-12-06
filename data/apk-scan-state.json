@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "stable": {
-      "version": "18.6.10.1002251336",
-      "snapshot": "data/version-snapshots/stable-18.6.10.1002251336.json",
-      "scannedAt": "2026-11-26T23:58:05.610312+00:00",
+      "version": "18.8.3.1022711984",
+      "snapshot": "data/version-snapshots/stable-18.8.3.1022711984.json",
+      "scannedAt": "2026-12-06T07:39:33.226405+00:00",
       "source": "apkpure",
-      "sha256": "dbee0764186a8d0c7cf8c7663ec78f17ef2f0941bd3589916af1d29f9690a25b",
-      "candidates": 754
+      "sha256": "9f93308ed80299097296ceaa2d1f9e6f1389566f6403bf2f277304f0a45f6f18",
+      "candidates": 747
     }
   },
   "history": [
@@ -18,6 +18,14 @@
       "count": 754,
       "added": null,
       "removed": null
+    },
+    {
+      "channel": "stable",
+      "version": "18.8.3.1022711984",
+      "date": "2026-12-06T07:39:33.226405+00:00",
+      "count": 747,
+      "added": 37,
+      "removed": 44
     }
   ],
   "notes": "Read-only candidate DEX string scans from downloaded Google Gboard APKs; not guaranteed working flags."
