@@ -24,13 +24,14 @@ Use **Name-derived** when all you know is the identifier. Reserve **Interpreted*
 
 ## Development
 
-Open `index.html` through a simple local HTTP server (fetching a JSON file from `file://` may be blocked by browsers):
+Generate and serve the site from a local HTTP server so the full directory and individual flag links are available.
 
 ```sh
-python3 -m http.server 8000
+node scripts/build-site.mjs
+python3 -m http.server 8000 --directory dist
 ```
 
-Then browse to http://localhost:8000 . No build tools or dependencies needed.
+Then browse to http://localhost:8000. The build needs no external dependencies.
 
 ## Licensing
 

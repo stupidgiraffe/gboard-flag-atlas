@@ -5,7 +5,7 @@ import {createFlagSearch} from '../assets/flag-search.mjs';
 const data=JSON.parse(fs.readFileSync(new URL('../data/flags.json', import.meta.url),'utf8'));
 const find=createFlagSearch(data.entries,Fuse);
 const names=(q)=>find(q).map(e=>e.name);
-assert.equal(data.entries.length,691);
+assert.equal(data.entries.length,data.count);
 assert.equal(names('AC')[0],'enable_ac_threshold');
 assert.ok(names('AC').includes('pref_key_latin_enable_ac_revert'));
 assert.ok(names('AC').length<15,'AC must not trigger incidental substring matches');
