@@ -48,7 +48,7 @@ jobs:
           function walk(dir){for(const ent of readdirSync(dir,{withFileTypes:true})){const p=join(dir,ent.name);if(ent.isDirectory())walk(p);else if(ent.isFile())paths.push(p);}}
           walk(root);paths.sort();
           const sitemapUrls=(readFileSync(join(root,'sitemap.xml'),'utf8').match(/<loc>/g)||[]).length;
-          if(paths.length!==sitemapUrls+8)throw Error('Incomplete release: '+paths.length+' files for '+sitemapUrls+' sitemap URLs');
+          if(paths.length!==sitemapUrls+9)throw Error('Incomplete release: '+paths.length+' files for '+sitemapUrls+' sitemap URLs');
           mkdirSync(dest,{recursive:true});let current=[];let index=0;
           function flush(){if(!current.length)return;const file='part-'+String(++index).padStart(3,'0')+'.json';writeFileSync(join(dest,file),JSON.stringify(current));chunks.push({file,count:current.length});current=[];}
           for(const file of paths){const item={path:relative(root,file).replaceAll('\\','/'),content:readFileSync(file,'utf8')};if(current.length&&JSON.stringify([...current,item]).length>300000)flush();current.push(item);}
