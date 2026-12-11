@@ -6,7 +6,7 @@
 
 **The independent, searchable field guide to Gboard developer experiments.**
 
-<a href="https://gboard-flag-atlas.shipstatic.com"><img alt="Open live Atlas" src="https://img.shields.io/badge/OPEN_THE_ATLAS-Explore_691_identifiers-204c3e?style=for-the-badge&labelColor=d8f58b"></a>
+<a href="https://gboard-flag-atlas.shipstatic.com"><img alt="Open live Atlas" src="https://img.shields.io/badge/OPEN_THE_ATLAS-Explore_the_catalog-204c3e?style=for-the-badge&labelColor=d8f58b"></a>
 <a href="https://github.com/stupidgiraffe/gboard-flag-atlas/stargazers"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/stupidgiraffe/gboard-flag-atlas?style=for-the-badge&logo=github"></a>
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/site-MIT-42695b?style=for-the-badge"></a>
 
@@ -31,9 +31,9 @@ Gboard's feature flags are a mixture of new UI, smart predictions, Emoji Kitchen
 
 ### [→ Explore the live catalog](https://gboard-flag-atlas.shipstatic.com)
 
-The current snapshot indexes **691 flag-like identifiers extracted from GboardWu 18.5.4.993608717**. Every entry has been rewritten for clarity; after two research passes on all 92 initially unresolved entries, 75 now have useful explanations and 17 remain explicitly marked **Unknown**. Public source references are linked for 70 entries overall; research-backed references are distinct from runtime verification. An identifier alone is never proof of a working toggle.
+The Atlas documents **962 identifiers** across GboardWu 18.5.4 and 18.8.3. The December 12 review added 243 registered Gboard flags and 28 source-backed GboardWu 5.0.1 patch preferences. The original 691 identifiers remain searchable. The review clarified 16 of 17 previously unresolved entries, with the limits of each finding explained on its entry.
 
-**All identifiers are included**, including the esoteric, potentially useless, and implementation-only ones. Nothing is hidden merely because it is unlikely to interest casual users.
+The [18.8.3 device snapshot](data/version-snapshots/gboardwu-18.8.3.1022711984.json) records 905 candidate strings under the original extraction rule and 1,990 names found at app flag-factory call sites. The review documented new registrations found by the original extraction rule and 90 additional registered names absent from the prior 18.6.3 stock APK's DEX strings. Differences between stock and patched builds can contribute to that comparison. It preserves raw candidates as research data. Registration establishes an APK declaration and the descriptions note where runtime behavior remains unverified.
 
 ## What's inside?
 
@@ -64,7 +64,7 @@ The current snapshot indexes **691 flag-like identifiers extracted from GboardWu
 
 | Label | Meaning |
 |---|---|
-| **Interpreted** | More specific explanation based on naming, context or known behavior; **not** independently verified in every runtime. |
+| **Interpreted** | Explanation supported by surrounding implementation or feature evidence. Runtime behavior can vary. |
 | **Name-derived** | A carefully edited interpretation based on the identifier; behavior not independently checked. |
 | **Code-referenced** | A matching flag or related implementation was found in public source; this does not establish runtime support. |
 | **Community-referenced** | A mod developer or technical investigation describes the feature; outcomes depend on build and eligibility. |
@@ -135,7 +135,7 @@ Run `node tests/search.test.mjs` to verify short acronyms, exact flag ranking, t
 
 Cloudflare Web Analytics measures privacy-friendly site traffic via the public Cloudflare beacon on the Atlas homepage and flag/topic/guide pages. Traffic is visible under **Cloudflare Dashboard → Web Analytics → gboard-flag-atlas.shipstatic.com**; there is no login, cookie, or local database on this site.
 
-To keep the catalog useful rather than generate hundreds of thin SEO pages, only **159 specifically interpreted or source-linked flag entries** have individual indexable HTML pages under `/flags/<identifier>/`. The remaining 532 name-only or unresolved identifiers remain available in the full Atlas and can be shared via `/?flag=<identifier>`. Ten topic hubs under `/topics/` provide crawlable internal links, alongside **20 original, user-focused technical guides**, an index at `/guides/`, `sitemap.xml` (211 URLs) and `robots.txt`. A sitemap aids discovery but does not guarantee ranking or indexing.
+To keep the catalog useful rather than generate hundreds of thin SEO pages, **432 specifically interpreted or source-linked flag entries** have individual indexable HTML pages under `/flags/<identifier>/`. Name-derived and unresolved entries remain available in the full Atlas and can be shared via `/?flag=<identifier>`. Ten topic hubs under `/topics/` provide crawlable internal links, alongside **40 original technical guides**, an index at `/guides/`, `sitemap.xml` (484 URLs) and `robots.txt`. A sitemap aids discovery but does not guarantee ranking or indexing.
 
 Static pages, topic hubs, the homepage assets and the sitemap are reproducibly generated from `data/flags.json` by:
 
